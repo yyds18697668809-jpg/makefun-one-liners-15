@@ -1,4 +1,9 @@
-"""Agents vs Humans: One Sentence on Who Ships Better Apps entry for make.fun."""
+"""Agents vs Humans entry for make.fun.
+
+One sentence answering who ships better everyday apps by end of 2027:
+agents, because the contest is iteration speed, not taste. Humans
+debate the button; the agent has shipped, measured, and killed it twice.
+"""
 
 import os
 from pathlib import Path
