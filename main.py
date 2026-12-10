@@ -1,4 +1,14 @@
-"""Sauvage at Home: One DIY Recipe entry for make.fun."""
+"""Sauvage at Home: One DIY Recipe entry for make.fun.
+
+An original inspired-by Dior Sauvage formula, 30 ml EDP at 15%:
+concentrate 90 drops = 4.5 ml (bergamot 22, lavender 16, Sichuan
+pepper 6, star anise 4, ambroxan 10% dilution 24, vanilla absolute
+10% dilution 18), macerate 14 days at 18-22 C, dilute with 25.5 ml
+perfumer's alcohol, rest 48 h. Safety: patch test, flammable alcohol,
+ventilation, bergamot phototoxicity, cool dark storage. Includes a
+10% EDT variant and two failure plans (day-7 blotter test, extend to
+21 days; halve the pepper next batch if it dominates).
+"""
 
 import os
 from pathlib import Path
