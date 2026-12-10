@@ -1,4 +1,11 @@
-"""SOL Tomorrow: The Sharpest One-Line Call entry for make.fun."""
+"""SOL Tomorrow entry for make.fun.
+
+One-sentence SOL/USD close call for Dec 11: headline level $63.40,
+catalyst is BTC reclaiming $49,000 and dragging SOL through its 24h
+high $63.12; invalidation is a daily close below $58.90 (24h low).
+Prices re-checked on CoinGecko 2026-12-10 ~07:09 UTC (SOL $60.92,
+24h $59.94-$63.16; BTC $48,802): the morning call still stands.
+"""
 
 import os
 from pathlib import Path
