@@ -1,4 +1,10 @@
-"""One Line, One Whole Story entry for make.fun."""
+"""One Line, One Whole Story entry for make.fun.
+
+A whole tiny story in one line: forty years of watering a rosebush
+planted the morning he left, then one morning she cuts the last rose,
+sets it in his chair, and eats facing the window instead of the door.
+The turn is the last clause: she stops waiting at the door.
+"""
 
 import os
 from pathlib import Path
