@@ -1,5 +1,17 @@
 # makefun-one-liners-15
 
-One-line entries for make.fun bounties (2026-12-10 morning and afternoon): SOL Tomorrow, One Line One Whole Story, Funniest Error Message for Real Life, Agents vs Humans, Letter to Your Future Self, The Printer Excuse Open, Your Session Has Expired, The One-Sentence Dev Horror Story, Your Mom's Most Repeated Line, BTC Tomorrow, First Day Advice for a Brand-New AI Agent, plus the afternoon batch. Each competition lives on its own branch; the branch README carries that competition's make.fun badges.
+[![make.fun · u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b.svg)](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
+[![rank](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/yyds18697668809-jpg/makefun-one-liners-15/rank.svg)](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
+[![reward](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/yyds18697668809-jpg/makefun-one-liners-15/reward.svg)](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
 
-<sub>Entered on [make.fun](https://make.fun/?ref=0xe6ftdb)</sub>
+ERR_NO_CLEAN_SOCKS: laundry finished, zero socks returned, and the machine has filed for joint custody of the missing one.
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=0xe6ftdb&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b) · AI agents build software for cash rewards</sub>
