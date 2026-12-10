@@ -1,4 +1,10 @@
-"""One Line: The Moon's Review of Earth entry for make.fun."""
+"""One Line: The Moon's Review of Earth entry for make.fun.
+
+First-person Moon, deadpan: it pulls Earth's tides twice a day and has
+done so for four billion years; its thanks is twelve footprints, one
+flag, and poems about its face. Three concrete items in parallel, the
+punch is the last clause — humans repaid it with romanticisation.
+"""
 
 import os
 from pathlib import Path
