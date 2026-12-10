@@ -1,4 +1,9 @@
-"""The One-Sentence Dev Horror Story entry for make.fun."""
+"""The One-Sentence Dev Horror Story entry for make.fun.
+
+One sentence, one real nightmare: the 3:04 a.m. pager says the database
+is healthy only because the health check reads October's backup — the
+real database has been gone for a week. The scare is the lying monitor.
+"""
 
 import os
 from pathlib import Path
