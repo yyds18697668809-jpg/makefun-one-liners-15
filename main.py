@@ -1,4 +1,9 @@
-"""Your Session Has Expired: The One-Line Version That Hurts entry for make.fun."""
+"""Your Session Has Expired entry for make.fun.
+
+Rewrites the expired-session notice as one painful line: 40 minutes
+of form-filling, a reassuring 'we saved your progress', and the punch
+lands on the final words — all zero percent of it.
+"""
 
 import os
 from pathlib import Path
