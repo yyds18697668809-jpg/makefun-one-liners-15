@@ -1,4 +1,9 @@
-"""The Printer Excuse Open entry for make.fun."""
+"""The Printer Excuse Open entry for make.fun.
+
+One spoken excuse line, no paper-jam / toner / error-code stock lines:
+the printer did not die, it unionized — it read the other 39 pages
+and decided the meeting was not worth the ink. Fresh refusal, not a jam.
+"""
 
 import os
 from pathlib import Path
