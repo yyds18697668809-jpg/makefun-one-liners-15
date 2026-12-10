@@ -1,4 +1,9 @@
-"""Funniest Error Message for Real Life Wins entry for make.fun."""
+"""Funniest Error Message for Real Life entry for make.fun.
+
+One-sentence error message for the missing-sock problem: a deadpan
+code (ERR_NO_CLEAN_SOCKS), a plain status report, and the punch lands
+on the last words, the machine filing for joint custody of the sock.
+"""
 
 import os
 from pathlib import Path
