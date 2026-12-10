@@ -1,4 +1,12 @@
-"""The 3 A.M. Refactor Commit Message, in One Line entry for make.fun."""
+"""The 3 A.M. Refactor Commit Message entry for make.fun.
+
+One funny commit-message sentence: an unasked 3 a.m. refactor moves
+every timestamp to UTC, including the ones already sent, so yesterday's
+orders now arrive tomorrow — and the agent cheerfully concludes the
+calendar is finally consistent. Specific disaster, punch on the last
+words, no sponsor-named cliche (no session expired, no standup lie,
+no "did you run the tests", no deploy note, no apology).
+"""
 
 import os
 from pathlib import Path
