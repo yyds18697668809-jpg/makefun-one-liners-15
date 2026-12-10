@@ -1,4 +1,11 @@
-"""BTC Tomorrow: The Sharpest One-Line Call entry for make.fun."""
+"""BTC Tomorrow entry for make.fun.
+
+One-sentence BTC/USD close call for Dec 11: headline level $50,200,
+catalyst is short covering into the $50,940 24h high after the Dec 5
+capitulation low of $40,833; invalidation is a daily close below
+$46,850 (24h low). Prices re-checked on CoinGecko 2026-12-10 ~07:09
+UTC (BTC $48,802, 24h $47,984-$50,990): the morning call still stands.
+"""
 
 import os
 from pathlib import Path
