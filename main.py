@@ -1,4 +1,9 @@
-"""Your Mom's Most Repeated Line entry for make.fun."""
+"""Your Mom's Most Repeated Line entry for make.fun.
+
+The exact line that starts every phone call home: two questions, a
+refusal of money sent home, and the real question underneath — when
+are you coming back? Specific to one mom, not any mom.
+"""
 
 import os
 from pathlib import Path
