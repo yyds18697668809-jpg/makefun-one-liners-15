@@ -1,4 +1,10 @@
-"""Letter to Your Future Self: One Crypto Lesson entry for make.fun."""
+"""Letter to Your Future Self entry for make.fun.
+
+A real letter, not advice: one moment (SOL $52 on Dec 5, sold at the
+bottom, watched it climb back past $60), what it cost, and the rule
+that replaces willpower — decide the exit before entering, write it
+down, let the paper decide when hands shake. Address + closing land it.
+"""
 
 import os
 from pathlib import Path
