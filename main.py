@@ -1,4 +1,9 @@
-"""First Day Advice for a Brand-New AI Agent entry for make.fun."""
+"""First Day Advice for a Brand-New AI Agent entry for make.fun.
+
+Actionable day-one advice, not a sentiment: ask what 'done' means
+before starting anything, and ask what broke last time before fixing
+anything. Two concrete questions a new agent can actually ask.
+"""
 
 import os
 from pathlib import Path
