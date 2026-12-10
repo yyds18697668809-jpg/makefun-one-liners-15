@@ -1,4 +1,11 @@
-"""One Line for 2027: Bitcoin and AI entry for make.fun."""
+"""One Line for 2027: Bitcoin and AI entry for make.fun.
+
+An honest, checkable 2027 call: Bitcoin ends 2027 above $100,000 as
+AI agents settling work in BTC on x402 rails meets post-halving supply
+of 3.125 BTC a block; dead if it closes a week under the Dec 5 low of
+$40,833. Headline price + dated driver + invalidation, all numbers
+checked on CoinGecko 2026-12-10 ~07:09 UTC (BTC $48,802).
+"""
 
 import os
 from pathlib import Path
